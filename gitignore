@@ -1,0 +1,13 @@
+# Compiled Java
+*.class
+bin/
+
+# Eclipse
+.metadata/
+.settings/
+.project
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db
